@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@600&display=swap');
+
+/* 2️⃣ Tailwind layers must follow */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 3️⃣ Your custom styles next */
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+.h1-title {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+/* overlay tweaks */
+.fixed.inset-0.z-50 { z-index: 9999; }
+
+/* small responsive tweaks for details */
+details summary { cursor: pointer; }
